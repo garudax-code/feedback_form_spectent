@@ -38,41 +38,6 @@ A full-stack feedback collection application built with the MERN stack (MongoDB,
 - **Nodemon** - Auto-restart during development
 - **Git** - Version control
 
-## 📁 Project Structure
-feedback-mern-app/
-├── backend/
-│ ├── config/
-│ │ └── db.js # Database configuration
-│ ├── controllers/
-│ │ └── feedbackController.js # Business logic
-│ ├── middleware/
-│ │ └── validation.js # Input validation
-│ ├── models/
-│ │ └── Feedback.js # Database schema
-│ ├── routes/
-│ │ └── feedback.js # API routes
-│ ├── .env # Environment variables
-│ ├── .gitignore
-│ ├── package.json
-│ └── server.js # Entry point
-└── frontend/
-├── public/
-│ └── index.html
-├── src/
-│ ├── components/
-│ │ ├── FeedbackForm.jsx
-│ │ ├── FeedbackList.jsx
-│ │ └── Navbar.jsx
-│ ├── styles/
-│ │ ├── FeedbackForm.css
-│ │ ├── FeedbackList.css
-│ │ └── Navbar.css
-│ ├── App.js
-│ ├── App.css
-│ ├── index.js
-│ └── index.css
-├── .gitignore
-└── package.json
 
 ## 🚀 Getting Started
 
@@ -136,3 +101,37 @@ XSS Protection - Input sanitization
 NoSQL Injection Prevention - Using Mongoose schema validation
 
 ## 📁 Project Structure
+feedback-mern-app/
+├── backend/
+│ ├── config/
+│ │ └── db.js # Database configuration
+│ ├── controllers/
+│ │ └── feedbackController.js # Business logic
+│ ├── middleware/
+│ │ └── validation.js # Input validation
+│ ├── models/
+│ │ └── Feedback.js # Database schema
+│ ├── routes/
+│ │ └── feedback.js # API routes
+│ ├── .env # Environment variables
+│ ├── .gitignore
+│ ├── package.json
+│ └── server.js # Entry point
+└── frontend/
+├── public/
+│ └── index.html
+├── src/
+│ ├── components/
+│ │ ├── FeedbackForm.jsx
+│ │ ├── FeedbackList.jsx
+│ │ └── Navbar.jsx
+│ ├── styles/
+│ │ ├── FeedbackForm.css
+│ │ ├── FeedbackList.css
+│ │ └── Navbar.css
+│ ├── App.js
+│ ├── App.css
+│ ├── index.js
+│ └── index.css
+├── .gitignore
+└── package.json
